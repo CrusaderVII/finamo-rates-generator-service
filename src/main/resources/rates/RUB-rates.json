@@ -1,0 +1,21 @@
+{
+  "baseCode": "RUB",
+  "name": "Russian Rubble",
+  "rates": [
+    {
+      "targetCode": "USD",
+      "max": "121",
+      "min": "60"
+    },
+    {
+      "targetCode": "EUR",
+      "max": "131",
+      "min": "70"
+    },
+    {
+      "targetCode": "CNY",
+      "max": "61",
+      "min": "32"
+    }
+  ]
+}
